@@ -11,9 +11,14 @@ Sidecar is a Chrome sidebar for summarizing web pages, translating selections, a
 3. Open a web page, click the Sidecar toolbar icon, and open the sidebar settings. Choose **Direct connection (直连)** and enter your model provider’s API key, API base URL, and model ID.
 4. Click **Summarize (总结)** or type a question in the chat box. To save the result, click **Save to Obsidian (保存到 Obsidian)** and choose your vault when prompted.
 
+## Connect a local model or a hosted API
+
+- **Local Ollama**. Start Ollama and download a model. In **Direct connection (直连)**, select **本地 Ollama**, use `http://localhost:11434/v1` as the API base URL, and enter the installed model ID. You can leave the API key empty.
+- **Hosted API**. Choose a provider preset or add an OpenAI-compatible endpoint in **Direct connection (直连)**. Enter the provider’s API key, base URL, and model ID. Sidecar appends `/chat/completions` to the base URL.
+
 ## Read in WeRead
 
-Open a book on WeRead and keep the sidebar open. Sidecar detects the reading page and attempts to refresh its context as you turn pages. Copy a word or passage from WeRead. When the excerpt appears in the sidebar, click **Quote this excerpt (引用这段)** to include it in your next question.
+Open a book on WeRead and keep the sidebar open. Sidecar detects the reading page and attempts to refresh its context as you turn pages. Copy a word or passage from WeRead. When the excerpt appears in the sidebar, click **Quote this excerpt (引用这段)** to include it in your next question. If the quote is a heading or a key sentence, **Summarize (总结)** uses it to locate the relevant text on the source page.
 
 If Sidecar needs to recognize text from a screenshot, use the macOS gateway. The gateway can also recover copied text when the browser-side copy detection misses it. Direct connection can still handle your model requests.
 
