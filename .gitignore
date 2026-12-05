@@ -1,0 +1,11 @@
+.DS_Store
+.env
+.env.*
+*.log
+/02-运行/bridge/state/
+/02-运行/bridge/bin/
+/02-运行/.sidecar-write-lock/
+/01-资料/
+/03-结果/
+/04-归档/
+/02-运行/codex-*
